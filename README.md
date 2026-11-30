@@ -14,7 +14,7 @@ Group case study analysing the Google Flu Trends data engineering lifecycle, wit
 - **Activity Log:** [`ACTIVITY_LOG.md`](./ACTIVITY_LOG.md)
 - **E-Portfolio:** [https://hazirahfatini.github.io](https://hazirahfatini.github.io)
 
-------------------------------------------------------------------------------------------------------------------------------
+
 # Google Flu Trends — Data Lifecycle & Model Drift Case Study
 
 ## Overview
