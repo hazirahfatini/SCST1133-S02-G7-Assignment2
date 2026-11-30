@@ -10,6 +10,6 @@ Group case study analysing the Google Flu Trends data engineering lifecycle, wit
 
 ## Deliverables & Links
 - **Slides & Presentation Materials:** (https://canva.link/tqvl1a8o2cvtxe1)
-- **YouTube Cover / Video:** *(https://youtu.be/HJHXenDgu6o)
+- **YouTube Video:** *(https://youtu.be/HJHXenDgu6o)
 - **Activity Log:** [`ACTIVITY_LOG.md`](./ACTIVITY_LOG.md)
 - **E-Portfolio:** [https://hazirahfatini.github.io](https://hazirahfatini.github.io)
